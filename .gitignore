@@ -1,0 +1,28 @@
+# Python & Django
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+*.sqlite3
+staticfiles/
+media/
+
+# Environment Secrets
+.env
+backend/.env
+frontend/.env
+frontend/.env.local
+
+# Node & Vite
+node_modules/
+frontend/dist/
+frontend/dist-ssr/
+*.local
+npm-debug.log*
+
+# Editors & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
