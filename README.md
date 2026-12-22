@@ -87,7 +87,7 @@ App runs at http://localhost:5173.
 ## Application Screenshots
 
 ### 1. Login Page
-![Login Page](screenshots/login.png)
+![Login Page](screenshots/login.PNG)
 
 ### 2. Dashboard
-![Dashboard](screenshots/dashboard1.png)
+![Dashboard](screenshots/dashboard1.PNG)
